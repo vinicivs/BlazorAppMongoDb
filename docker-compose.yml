@@ -1,0 +1,6 @@
+services:
+  blazorappmongodb:
+    image: ${DOCKER_REGISTRY-}blazorappmongodb
+    build:
+      context: .
+      dockerfile: BlazorAppMongoDb/Dockerfile
